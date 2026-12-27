@@ -14,6 +14,19 @@ Unity 6 · C# · 3인칭 생존 디펜스 · 팀 프로젝트
 
 낮에는 마을을 탐사해 자원을 모으고 생존자를 구출합니다. 기지로 돌아오면 한정된 재료를 방어 시설과 연구에 나눠 씁니다. 밤에는 직접 무기를 들고 코어를 지킵니다. 7일차 중간 보스를 넘기고 14일차 마지막 공격을 막아 백신을 완성하는 것이 목표입니다.
 
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="assets/gameplay/gathering.png"><img src="assets/gameplay/gathering.png" width="100%" alt="상점에서 식량을 채집하는 플레이어"></a><br><b>낮 채집</b></td>
+    <td width="50%" align="center"><a href="assets/gameplay/building.png"><img src="assets/gameplay/building.png" width="100%" alt="기지에 방어벽을 세울 위치를 미리 보는 화면"></a><br><b>건설</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="assets/gameplay/night-defense.png"><img src="assets/gameplay/night-defense.png" width="100%" alt="포탑과 함께 몰려오는 적을 막는 야간 전투"></a><br><b>야간 방어</b></td>
+    <td width="50%" align="center"><a href="assets/gameplay/boss.png"><img src="assets/gameplay/boss.png" width="100%" alt="쉘터 입구에 나타난 최종 보스"></a><br><b>보스전</b></td>
+  </tr>
+</table>
+
+<sub>Unity 플레이 모드에서 촬영한 화면입니다. 보스전은 발표용으로 전투 상황을 구성해 촬영했습니다. 각 이미지를 누르면 원본을 볼 수 있습니다.</sub>
+
 ## 이어하기와 재도전은 어디서 시작해야 할까?
 
 플레이어가 아침에 모은 금속을 전부 방어벽에 쓰고 게임을 저장했다고 가정해 봅시다. 잠깐 쉬고 돌아온 사람은 방어벽이 그대로 있기를 기대합니다. 반면 그날 밤에 패배한 사람은 금속을 쓰기 전부터 다른 전략을 시도하고 싶을 수 있습니다.
