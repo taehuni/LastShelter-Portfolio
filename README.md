@@ -1,6 +1,6 @@
 <div align="center">
 
-# Last Shelter
+<img src="assets/last-shelter.png" width="100%" alt="Last Shelter · 폐허 너머 불이 켜진 쉘터를 바라보는 생존자 콘셉트 아트">
 
 **낮에 지은 방어벽이 밤에 무너졌다. 다음 도전에서는 그 자원으로 포탑을 지을 수 있을까?**
 
